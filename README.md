@@ -62,4 +62,8 @@ The pipeline, gene-set builder and analysis plan were developed with substantial
 
 ## Contact and licence
 
-Contact: to be added. Licence: to be added before any reuse.
+Contact: Om Chhaya, omchhaya9@gmail.com. Questions and corrections can also be raised as issues on this repository (GitHub account scinMP).
+
+Licence: the code, configuration files and documentation in this repository are released under the MIT Licence (see LICENSE). The licence does not cover the data. The Burger et al. atlas is used under its own terms (CC BY 4.0 with the BICAN-BY-NR condition), and the SCGSv2 and CiliaCarta supplements belong to their publishers, which is why neither is redistributed here.
+
+Suggested citation: Chhaya O, et al. Striatal cell classes and the primary-cilium gene program (Q1): pre-registered analysis plan and pipeline. GitHub, scinMP/striatal-cilia-q1-prereg, tag prereg-v1, commit 0dc059b, 2027-01-01.
