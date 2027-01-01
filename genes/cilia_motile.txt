@@ -1,0 +1,23 @@
+# Negative-control set: motile-cilia genes. Neurons are not expected to express most of these,
+# so many may fail the detection filter; if fewer than min_set_genes remain the control is
+# reported "not evaluable". DRAFT from recall; review before freezing.
+DNAH5
+DNAH9
+DNAH11
+DNAI1
+DNAI2
+RSPH1
+RSPH4A
+RSPH9
+CCDC39
+CCDC40
+FOXJ1
+DNAAF1
+DNAAF2
+LRRC6
+ZMYND10
+CFAP43
+CFAP44
+SPAG1
+ARMC4
+HYDIN

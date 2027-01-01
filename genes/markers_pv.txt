@@ -1,0 +1,5 @@
+# Positive control: fast-spiking PV interneuron markers. DRAFT from recall; review before freezing.
+PVALB
+PTHLH
+KCNC1
+KCNS3

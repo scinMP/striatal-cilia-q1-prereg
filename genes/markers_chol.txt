@@ -1,0 +1,7 @@
+# Positive control: cholinergic interneuron markers. DRAFT from recall; review before freezing.
+CHAT
+SLC5A7
+SLC18A3
+ISL1
+LHX8
+GBX2

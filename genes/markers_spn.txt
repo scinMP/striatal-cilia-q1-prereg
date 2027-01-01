@@ -1,0 +1,10 @@
+# Positive control: striatal projection neuron (D1 + D2 SPN) markers. DRAFT from recall; review before freezing.
+PPP1R1B
+DRD1
+DRD2
+ADORA2A
+PDE10A
+GPR88
+RGS9
+FOXP1
+BCL11B

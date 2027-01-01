@@ -1,0 +1,8 @@
+*.h5ad
+elig/
+results*/
+donor_map_LOCAL_ONLY.csv
+hgnc_complete_set.txt
+*.pdf
+*.xlsx
+__pycache__/

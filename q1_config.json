@@ -1,0 +1,153 @@
+{
+  "seed": 20261231,
+  "columns": {
+    "donor": "donor_internal_id",
+    "village": "village",
+    "region": "brain_region_abbreviation",
+    "label": "annotation_sub_class",
+    "metadata_exclusion": "metadata_exclusion_donor",
+    "ctp_sample": "ctp_outlier_sample",
+    "ctp_donor": "ctp_outlier_donor",
+    "gex_donor": "gex_outlier_donor",
+    "gene": "gene_symbol"
+  },
+  "covariates": {
+    "numeric": {
+      "age": "age",
+      "sex": "sex",
+      "pmi": "pmi_hr",
+      "rqs": "rqs",
+      "contamination": "frac_contamination"
+    },
+    "categorical": {
+      "biobank": "biobank"
+    }
+  },
+  "regions": [
+    "CaH",
+    "Pu"
+  ],
+  "classes": {
+    "CHOL": [
+      "cholinergic_GABA"
+    ],
+    "PV": [
+      "FS_PTHLH-PVALB_GABA"
+    ],
+    "PROJ": [
+      "STR_D1_SPN",
+      "STR_D2_SPN"
+    ]
+  },
+  "contrasts": [
+    {
+      "name": "CHOL_minus_PROJ",
+      "a": "CHOL",
+      "b": "PROJ",
+      "role": "primary",
+      "predicted": "-"
+    },
+    {
+      "name": "PV_minus_PROJ",
+      "a": "PV",
+      "b": "PROJ",
+      "role": "secondary",
+      "predicted": null
+    },
+    {
+      "name": "PV_minus_CHOL",
+      "a": "PV",
+      "b": "CHOL",
+      "role": "secondary",
+      "predicted": null
+    }
+  ],
+  "gene_sets": {
+    "cilia_primary": {
+      "file": "genes/cilia_primary.txt",
+      "role": "primary"
+    },
+    "cilia_motile": {
+      "file": "genes/cilia_motile.txt",
+      "role": "negative_control"
+    },
+    "markers_chol": {
+      "file": "genes/markers_chol.txt",
+      "role": "positive_control",
+      "expect": {
+        "CHOL_minus_PROJ": "+",
+        "PV_minus_CHOL": "-"
+      }
+    },
+    "markers_pv": {
+      "file": "genes/markers_pv.txt",
+      "role": "positive_control",
+      "expect": {
+        "PV_minus_PROJ": "+",
+        "PV_minus_CHOL": "+"
+      }
+    },
+    "markers_spn": {
+      "file": "genes/markers_spn.txt",
+      "role": "positive_control",
+      "expect": {
+        "CHOL_minus_PROJ": "-",
+        "PV_minus_PROJ": "-"
+      }
+    }
+  },
+  "specs": [
+    {
+      "name": "primary",
+      "cohort": "metadata_core",
+      "min_nuclei": 10,
+      "weighting": "equal"
+    },
+    {
+      "name": "qc_clean",
+      "cohort": "metadata_core_qc_clean",
+      "min_nuclei": 10,
+      "weighting": "equal"
+    },
+    {
+      "name": "all_donors",
+      "cohort": "all",
+      "min_nuclei": 10,
+      "weighting": "equal"
+    },
+    {
+      "name": "min20",
+      "cohort": "metadata_core",
+      "min_nuclei": 20,
+      "weighting": "equal"
+    },
+    {
+      "name": "nuclei_weighted",
+      "cohort": "metadata_core",
+      "min_nuclei": 10,
+      "weighting": "nuclei"
+    },
+    {
+      "name": "short_pmi",
+      "cohort": "metadata_core",
+      "min_nuclei": 10,
+      "weighting": "equal",
+      "pmi_max": 24
+    }
+  ],
+  "min_donors": 15,
+  "min_detect": 0.05,
+  "min_set_genes": 4,
+  "gene_filter_detect": 0.01,
+  "n_null": 500,
+  "n_boot": 5000,
+  "n_perm": 10000,
+  "equivalence_margin": 0.1,
+  "chunk_rows": 5000,
+  "_notes": {
+    "status": "FROZEN 2027-01-01, approved by S. Chhaya. Values marked for sign-off: equivalence_margin (log2 units), short_pmi threshold (hours), marker lists, cilia_primary.txt (to be built: SCGSv2 intersect CiliaCarta, HGNC-harmonised).",
+    "region_values": "CaH and Pu are taken from the file names; the eligibility run prints the values actually in obs.",
+    "pair_unit": "library = one h5ad file (primary). 'village' pools GEX/GEMX/_redo files of a village for a donor (sensitivity run; mixes chemistries)."
+  },
+  "pair_unit": "library"
+}
