@@ -1,0 +1,4013 @@
+{
+  "inputs": {
+    "config_sha256": "cd9ed74c1ea3cf7553985bdc565dc06f6babb3024ebfcfbe511b17e6f000ee0e",
+    "script_sha256": "2f6d806c799a049bbaa34cb8f44cc401444634c396e86f7ed0ef9881a00d8104",
+    "gene_set_sha256": {
+      "cilia_primary": "aa8cffcf37701e8c05da09bef757929fb7f2f5433c474ad3697f847bff9d70cc",
+      "cilia_motile": "ba1f467530d709dc65178220413a3af09f7771045f0942bb0444b05529400792",
+      "markers_chol": "07cda0eb8ca737d6988cb5748f1a86cb95d8bfd6ac9c254aeeadeabc326f9b51",
+      "markers_pv": "6461d367b591486bf96222b13528d7156f7a611db0606254451229e7cd8bc873",
+      "markers_spn": "45d3c014e004a2d503c8c3ed2a7fad78a05105985b921ec86f89475cf7aa021c"
+    },
+    "files": {
+      "v12_10X-GEMX-3P_CaH.h5ad": "6b8987dc60ffc34800dedff3071fc0a0cb97644cf9a4a8bfb56b57c7fec763b6",
+      "v12_10X-GEMX-3P_CaH_redo.h5ad": "c20a9b9535253ac27a0b3c3b23f56b9236c50165d01a9ff8ba69c5ae04c3b3ab",
+      "v12_10X-GEX-3P_CaH.h5ad": "969ecbf971e327242a3c279a9ce8abd989c5ff252dca144c6388ac1deaa5da9f",
+      "v15_10X-GEMX-3P_CaH.h5ad": "6207aa5ace4bb33d7ef1fec7979ea8d9ce3fc252a7a0f956b84030556ec09dc0",
+      "v15_10X-GEMX-3P_CaH_redo.h5ad": "c3e70f4751a18a272a3938d1e9a99d65ffc16caa6e3f466327f5a98d6a3c4bda",
+      "v15_10X-GEX-3P_CaH.h5ad": "d19323d800a5166c76699e02ac0da5fb68914b4c3c19bc4185a70f0e2d1e1c51",
+      "v17_10X-GEMX-3P_CaH.h5ad": "751be87c5bf1d7a19d9024b933f433a2244e8203449b3c689d968c9c663d34ac",
+      "v17_10X-GEX-3P_CaH.h5ad": "baca7301ef83f2915ebc867c3d1c9b2f0dd6c7b029e531bb7342199cbf6de004",
+      "v20_10X-GEMX-3P_Pu.h5ad": "9793fc167e8770c2fe4dc92b41750f8feb943a77a00021bd6aef72b8ac6c86fd",
+      "v20_10X-GEX-3P_Pu.h5ad": "92b3b665bc85926e88702b9b154a9b7ccb181f827b5eea3e509962ada4b867bb",
+      "v25_10X-GEMX-3P_CaH.h5ad": "33e8d7296e3ffc3ac25446552042d0989a6f606fabd0192b4c87fb8e4c285e6c",
+      "v28_10X-GEMX-3P_Pu.h5ad": "9906a7408079de2eb1002a6ae7eceb98bd276f13701ac11ce6cecf74dfa9be30",
+      "v33_10X-GEMX-3P_Pu.h5ad": "8c69cf87afa6c69117d953ee3b34d92d03c315d54bc88e9c91369261b8f1fb10",
+      "v34_10X-GEMX-3P_CaH_29k.h5ad": "28bcc24bc6616249abbe7eef422baf3e5bbcc58539aa8247cd70b58ef6e31fc7",
+      "v34_10X-GEMX-3P_CaH_40k.h5ad": "006a0abe8542e36e91f816a93de9bae491183cd5bce2f7f73881d9f5f5176a4b",
+      "v41_10X-GEMX-3P_CaH.h5ad": "135c3e0ded40628c22cb5e1a3621e4c9b913ff966aba2237ceb5d74a1446a460",
+      "v42_10X-GEMX-3P_Pu.h5ad": "cd316b9a1a096cdaa1e643fc0f91d32e663ae31109c4d83d1d6947dc2e09cfb3",
+      "v46_10X-GEMX-3P_CaH.h5ad": "dd47b7f6171337f6158d421325a42cbc5a93699b1baa2d056d36f87c5fd55a44",
+      "v47_10X-GEMX-3P_Pu.h5ad": "b125b7379a7664ac685860db6fd1d74b8544c2a46aeecc553a30ab00d6b2b1d6",
+      "v65_10X-GEMX-3P_Pu.h5ad": "17065788d8cdd0c2e64cf477abdf0a4ad2931c73791fcb3f6321c00541a34214",
+      "v66_10X-GEMX-3P_Pu.h5ad": "0cea94dc773257aa975a3561b19b7a28d83940cb04d97b659759a9f7a0249155",
+      "v82_10X-GEMX-3P_CaH.h5ad": "485522b946fe68f01b2dfbc2210d1b2018b9ae82b2d4cc80dc516fe0b2684a29",
+      "v83_10X-GEMX-3P_Pu.h5ad": "d0501b591a84261913af9e55f05484bb5af71edfc865bdeecce81a5c1eab08a7",
+      "v8_10X-GEMX-3P_CaH.h5ad": "b3bb91b9380bd13f4065be51e5d25e4af2d47270e8308a75a79121296d464e70",
+      "v8_10X-GEX-3P_CaH.h5ad": "50d8a88580461ab8c55e0d1e613fcea5e983f7b3a7083525f1fa692bf06c8d4e",
+      "v93_10X-GEMX-3P_Pu.h5ad": "da2d25ca6c76cf929314fd535b1b3810977e538d40308bc7d0f6d0b0c4b3c0b8"
+    },
+    "files_hash_type": "sha256"
+  },
+  "results": {
+    "primary|CaH|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -0.2859604472145897,
+      "sd_donor": 0.05986064230071067,
+      "boot_ci95": [
+        -0.30109935685014994,
+        -0.27230286032066375
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.30056160514194563,
+        -0.27135928928723374
+      ],
+      "ci90": [
+        -0.2981607453930833,
+        -0.2737601490360961
+      ],
+      "dz": -4.77710288803892,
+      "p_t": 2.256223830595786e-47,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07119236094403616,
+      "predicted_sign": "-",
+      "adjusted": {
+        "n_donors": 56,
+        "adjusted_estimate": -0.28117130189620654,
+        "ci95": [
+          -0.2945945209555703,
+          -0.26774808283684276
+        ],
+        "n_covariate_terms": 9
+      },
+      "leave_one_village_out": {
+        "n_villages": 9,
+        "min": -0.29009270002257725,
+        "max": -0.2822232441294108
+      }
+    },
+    "primary|CaH|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -1.100421851377374,
+      "sd_donor": 0.2637812848081073,
+      "boot_ci95": [
+        -1.1649578362992918,
+        -1.0411150730409116
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.164763162291078,
+        -1.0360805404636702
+      ],
+      "ci90": [
+        -1.1541835586507163,
+        -1.0466601441040317
+      ],
+      "dz": -4.171720719981695,
+      "p_t": 1.1394763538620639e-43,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.007984031936127744,
+      "random_set_sd_of_mean_contrast": 0.37037997066813966,
+      "predicted_sign": "-"
+    },
+    "primary|CaH|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|CaH|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|CaH|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -3.3809850679682714,
+      "sd_donor": 0.40764287373647273,
+      "boot_ci95": [
+        -3.479678554327831,
+        -3.286308676356174
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.4804169776274967,
+        -3.281553158309046
+      ],
+      "ci90": [
+        -3.464067447621654,
+        -3.2979026883148888
+      ],
+      "dz": -8.293987913925765,
+      "p_t": 8.626645886887479e-63,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.522536226452898,
+      "predicted_sign": "-"
+    },
+    "primary|CaH|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "estimate": -0.21779574052613587,
+      "sd_donor": 0.05819052161223512,
+      "boot_ci95": [
+        -0.22794497667027197,
+        -0.20876927847310128
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.22751949403568353,
+        -0.20807198701658822
+      ],
+      "ci90": [
+        -0.22593940141906063,
+        -0.2096520796332111
+      ],
+      "dz": -3.742804403395178,
+      "p_t": 7.703518816962611e-84,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.06584545812908567,
+      "predicted_sign": null,
+      "adjusted": {
+        "n_donors": 123,
+        "adjusted_estimate": -0.21799290865152346,
+        "ci95": [
+          -0.22784388398744151,
+          -0.2081419333156054
+        ],
+        "n_covariate_terms": 9
+      },
+      "leave_one_village_out": {
+        "n_villages": 9,
+        "min": -0.22053137521137953,
+        "max": -0.21433486407750463
+      }
+    },
+    "primary|CaH|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "estimate": -1.2024153387233665,
+      "sd_donor": 0.22470150835937128,
+      "boot_ci95": [
+        -1.241607024252171,
+        -1.1677264186697145
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.2399634139076707,
+        -1.1648672635390622
+      ],
+      "ci90": [
+        -1.2338619186045592,
+        -1.1709687588421738
+      ],
+      "dz": -5.351167188429865,
+      "p_t": 2.1748013210009006e-104,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.33697166239284787,
+      "predicted_sign": null
+    },
+    "primary|CaH|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|CaH|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|CaH|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "estimate": -3.810326744426523,
+      "sd_donor": 0.4504303502899019,
+      "boot_ci95": [
+        -3.8846967479610535,
+        -3.738256373796859
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.885594564306613,
+        -3.7350589245464327
+      ],
+      "ci90": [
+        -3.873363677710706,
+        -3.74728981114234
+      ],
+      "dz": -8.45930284665355,
+      "p_t": 1.9990480293974687e-131,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.4657566387500336,
+      "predicted_sign": "-"
+    },
+    "primary|CaH|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": 0.05151008025179963,
+      "sd_donor": 0.05701780431788056,
+      "boot_ci95": [
+        0.03783373026476182,
+        0.06464286152052963
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        0.03760234499339314,
+        0.06541781551020612
+      ],
+      "ci90": [
+        0.039889185663555565,
+        0.0631309748400437
+      ],
+      "dz": 0.9034034345592341,
+      "p_t": 3.205235135072017e-10,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.3592814371257485,
+      "random_set_sd_of_mean_contrast": 0.05827924132471296,
+      "predicted_sign": null,
+      "adjusted": {
+        "n_donors": 56,
+        "adjusted_estimate": 0.04899059086148128,
+        "ci95": [
+          0.03341416875390561,
+          0.06456701296905695
+        ],
+        "n_covariate_terms": 9
+      },
+      "leave_one_village_out": {
+        "n_villages": 9,
+        "min": 0.04702416800621758,
+        "max": 0.05586660118510992
+      }
+    },
+    "primary|CaH|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -0.10044827123263904,
+      "sd_donor": 0.3292882044344576,
+      "boot_ci95": [
+        -0.17995509440886978,
+        -0.021558801714958244
+      ],
+      "p_signflip": 0.014498550144985502,
+      "ci95": [
+        -0.18076797532819486,
+        -0.02012856713708322
+      ],
+      "ci90": [
+        -0.16756105396189225,
+        -0.033335488503385816
+      ],
+      "dz": -0.30504667303572525,
+      "p_t": 0.01503113386654184,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.7145708582834331,
+      "random_set_sd_of_mean_contrast": 0.31278004184223984,
+      "predicted_sign": null
+    },
+    "primary|CaH|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|CaH|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|CaH|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -0.6938534319328274,
+      "sd_donor": 0.47814357760509796,
+      "boot_ci95": [
+        -0.8092881522045022,
+        -0.5863203810598134
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.8104818144598912,
+        -0.5772250494057637
+      ],
+      "ci90": [
+        -0.7913046786068818,
+        -0.5964021852587731
+      ],
+      "dz": -1.4511403361479127,
+      "p_t": 4.815846221639243e-18,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.06387225548902195,
+      "random_set_sd_of_mean_contrast": 0.36925717263573166,
+      "predicted_sign": null
+    },
+    "primary|Pu|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "estimate": -0.27806560321830726,
+      "sd_donor": 0.045460033698341,
+      "boot_ci95": [
+        -0.2903528511889491,
+        -0.26516950257903615
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.29085144373114724,
+        -0.26527976270546727
+      ],
+      "ci90": [
+        -0.28873387493473734,
+        -0.26739733150187717
+      ],
+      "dz": -6.116704731533335,
+      "p_t": 1.7138035812053093e-41,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07346592059622445,
+      "predicted_sign": "-",
+      "adjusted": {
+        "n_donors": 44,
+        "adjusted_estimate": -0.27906848355796604,
+        "ci95": [
+          -0.292643728332379,
+          -0.2654932387835531
+        ],
+        "n_covariate_terms": 9
+      },
+      "leave_one_village_out": {
+        "n_villages": 7,
+        "min": -0.283060183405214,
+        "max": -0.26985630375843117
+      }
+    },
+    "primary|Pu|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "estimate": -0.9193037834220599,
+      "sd_donor": 0.2967948072160735,
+      "boot_ci95": [
+        -1.000399873933427,
+        -0.8371927609956128
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.0027786680929505,
+        -0.8358288987511694
+      ],
+      "ci90": [
+        -0.9889537020388625,
+        -0.8496538648052573
+      ],
+      "dz": -3.0974389075236934,
+      "p_t": 1.774357107188347e-27,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.00998003992015968,
+      "random_set_sd_of_mean_contrast": 0.35380121806959397,
+      "predicted_sign": "-"
+    },
+    "primary|Pu|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|Pu|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|Pu|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "estimate": -3.1961485269983645,
+      "sd_donor": 0.42737394055066125,
+      "boot_ci95": [
+        -3.3068645404747627,
+        -3.0808845750436213
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.316349384733851,
+        -3.0759476692628778
+      ],
+      "ci90": [
+        -3.2964419265275047,
+        -3.0958551274692243
+      ],
+      "dz": -7.478576075275442,
+      "p_t": 9.105185954313804e-46,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.4755892756313363,
+      "predicted_sign": "-"
+    },
+    "primary|Pu|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "estimate": -0.2257903258165455,
+      "sd_donor": 0.051127602053480645,
+      "boot_ci95": [
+        -0.2349583181067396,
+        -0.2162603189846507
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.23532009064324033,
+        -0.2162605609898507
+      ],
+      "ci90": [
+        -0.23376752978295912,
+        -0.2178131218501319
+      ],
+      "dz": -4.416211923656495,
+      "p_t": 1.6579033199836645e-75,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.06767744970801738,
+      "predicted_sign": null,
+      "adjusted": {
+        "n_donors": 98,
+        "adjusted_estimate": -0.22479479773409833,
+        "ci95": [
+          -0.23539886131351886,
+          -0.2141907341546778
+        ],
+        "n_covariate_terms": 9
+      },
+      "leave_one_village_out": {
+        "n_villages": 9,
+        "min": -0.2292136474175638,
+        "max": -0.22095515812984937
+      }
+    },
+    "primary|Pu|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "estimate": -1.1723534528334243,
+      "sd_donor": 0.25742433214285687,
+      "boot_ci95": [
+        -1.2195103358025048,
+        -1.1259425109662518
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.2203352326834611,
+        -1.1243716729833875
+      ],
+      "ci90": [
+        -1.2125181842298496,
+        -1.132188721436999
+      ],
+      "dz": -4.554167211290774,
+      "p_t": 6.208825809724294e-77,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.00998003992015968,
+      "random_set_sd_of_mean_contrast": 0.35202517280992146,
+      "predicted_sign": null
+    },
+    "primary|Pu|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|Pu|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|Pu|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "estimate": -3.550782905919093,
+      "sd_donor": 0.4409656852561917,
+      "boot_ci95": [
+        -3.630374340918186,
+        -3.470340418097873
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.6329752855409287,
+        -3.468590526297257
+      ],
+      "ci90": [
+        -3.6195847482155186,
+        -3.4819810636226673
+      ],
+      "dz": -8.05228847649713,
+      "p_t": 6.784119114236783e-104,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.5131755491549308,
+      "predicted_sign": "-"
+    },
+    "primary|Pu|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "estimate": 0.024101319343555815,
+      "sd_donor": 0.046697344167083724,
+      "boot_ci95": [
+        0.0108967854855928,
+        0.03740516005589329
+      ],
+      "p_signflip": 0.0004999500049995,
+      "ci95": [
+        0.010541824042669713,
+        0.03766081464444192
+      ],
+      "ci90": [
+        0.012791789440441155,
+        0.03541084924667048
+      ],
+      "dz": 0.5161175602903877,
+      "p_t": 0.0008214383297355768,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.6666666666666666,
+      "random_set_sd_of_mean_contrast": 0.05642813690749663,
+      "predicted_sign": null,
+      "adjusted": {
+        "n_donors": 41,
+        "adjusted_estimate": 0.023209167830198357,
+        "ci95": [
+          0.00778679919309443,
+          0.03863153646730229
+        ],
+        "n_covariate_terms": 8
+      },
+      "leave_one_village_out": {
+        "n_villages": 7,
+        "min": 0.021002626929184354,
+        "max": 0.026392440506843407
+      }
+    },
+    "primary|Pu|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "estimate": -0.12439971230483322,
+      "sd_donor": 0.26171560451004594,
+      "boot_ci95": [
+        -0.1950071235456762,
+        -0.04822700162691936
+      ],
+      "p_signflip": 0.0014998500149985001,
+      "ci95": [
+        -0.2003940021904662,
+        -0.048405422419200234
+      ],
+      "ci90": [
+        -0.18778405477894916,
+        -0.0610153698307173
+      ],
+      "dz": -0.4753240164556491,
+      "p_t": 0.0018868494808936419,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.6007984031936128,
+      "random_set_sd_of_mean_contrast": 0.2705398349990039,
+      "predicted_sign": null
+    },
+    "primary|Pu|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|Pu|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "primary|Pu|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "estimate": -0.5066678402995927,
+      "sd_donor": 0.3445687169652446,
+      "boot_ci95": [
+        -0.6034460969606265,
+        -0.41326805554146223
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.6067201662264263,
+        -0.40661551437275895
+      ],
+      "ci90": [
+        -0.5901182008651333,
+        -0.423217479734052
+      ],
+      "dz": -1.470440627234011,
+      "p_t": 1.7523498228288464e-13,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.1377245508982036,
+      "random_set_sd_of_mean_contrast": 0.3650733526130079,
+      "predicted_sign": null
+    },
+    "qc_clean|CaH|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "estimate": -0.28727499617250557,
+      "sd_donor": 0.06177993746561501,
+      "boot_ci95": [
+        -0.30290853072334945,
+        -0.2730116711379799
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.30283407193816847,
+        -0.27171592040684267
+      ],
+      "ci90": [
+        -0.30027198450223463,
+        -0.2742780078427765
+      ],
+      "dz": -4.6499722718624446,
+      "p_t": 6.558128411653561e-44,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07479925979978348,
+      "predicted_sign": "-"
+    },
+    "qc_clean|CaH|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "estimate": -1.1376031496893644,
+      "sd_donor": 0.2669074139565753,
+      "boot_ci95": [
+        -1.2047262146170035,
+        -1.0743911784522913
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.2048229114199238,
+        -1.070383387958805
+      ],
+      "ci90": [
+        -1.1937539437273565,
+        -1.0814523556513722
+      ],
+      "dz": -4.2621639197869845,
+      "p_t": 1.1280213081760666e-41,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.3803253415166068,
+      "predicted_sign": "-"
+    },
+    "qc_clean|CaH|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|CaH|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|CaH|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "estimate": -3.334998216188011,
+      "sd_donor": 0.40876839879867294,
+      "boot_ci95": [
+        -3.434930968047538,
+        -3.231576105949501
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.437945204294904,
+        -3.232051228081118
+      ],
+      "ci90": [
+        -3.420993092950477,
+        -3.2490033394255455
+      ],
+      "dz": -8.158649802649172,
+      "p_t": 1.1850560217304294e-58,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.4977040501566926,
+      "predicted_sign": "-"
+    },
+    "qc_clean|CaH|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 250,
+      "n_donors": 124,
+      "estimate": -0.20664610009468148,
+      "sd_donor": 0.042021916469685595,
+      "boot_ci95": [
+        -0.21405896146008624,
+        -0.1992874695149617
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.2141158672813153,
+        -0.19917633290804768
+      ],
+      "ci90": [
+        -0.21290035648020642,
+        -0.20039184370915655
+      ],
+      "dz": -4.917579145723993,
+      "p_t": 3.0853788529123486e-88,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.005988023952095809,
+      "random_set_sd_of_mean_contrast": 0.06631210087010898,
+      "predicted_sign": null
+    },
+    "qc_clean|CaH|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 250,
+      "n_donors": 124,
+      "estimate": -1.2062795272892475,
+      "sd_donor": 0.17209083581228538,
+      "boot_ci95": [
+        -1.2369848913326975,
+        -1.1758669244034292
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.2368701948852467,
+        -1.1756888596932482
+      ],
+      "ci90": [
+        -1.2318923574310081,
+        -1.1806666971474868
+      ],
+      "dz": -7.009551215179423,
+      "p_t": 1.2313020454213983e-106,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.3306787222816034,
+      "predicted_sign": null
+    },
+    "qc_clean|CaH|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 250,
+      "n_donors": 124,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|CaH|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 250,
+      "n_donors": 124,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|CaH|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 250,
+      "n_donors": 124,
+      "estimate": -3.769483520323286,
+      "sd_donor": 0.41580029830164544,
+      "boot_ci95": [
+        -3.843917341048329,
+        -3.6993212245035823
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.8433956996187444,
+        -3.6955713410278275
+      ],
+      "ci90": [
+        -3.831368410143393,
+        -3.707598630503179
+      ],
+      "dz": -9.06561042817888,
+      "p_t": 3.6485941602953524e-120,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.508082543130361,
+      "predicted_sign": "-"
+    },
+    "qc_clean|CaH|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "estimate": 0.05442545184941896,
+      "sd_donor": 0.05578002932224153,
+      "boot_ci95": [
+        0.0409494507998566,
+        0.06829243146381132
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        0.04037743338195621,
+        0.06847347031688171
+      ],
+      "ci90": [
+        0.04269069749592648,
+        0.06616020620291144
+      ],
+      "dz": 0.9757157267702896,
+      "p_t": 1.0986718559510214e-10,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.3393213572854291,
+      "random_set_sd_of_mean_contrast": 0.061590994370687116,
+      "predicted_sign": null
+    },
+    "qc_clean|CaH|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "estimate": -0.0665288839765863,
+      "sd_donor": 0.33567387492054657,
+      "boot_ci95": [
+        -0.1481980730678735,
+        0.016114119734611885
+      ],
+      "p_signflip": 0.12158784121587841,
+      "ci95": [
+        -0.15106725463047832,
+        0.018009486677305744
+      ],
+      "ci90": [
+        -0.13714646006858974,
+        0.004088692115417153
+      ],
+      "dz": -0.19819500100308243,
+      "p_t": 0.12077973953672437,
+      "ci_basis": "t",
+      "outcome": "inconclusive",
+      "set_level_p": 0.8263473053892215,
+      "random_set_sd_of_mean_contrast": 0.3073211977890632,
+      "predicted_sign": null
+    },
+    "qc_clean|CaH|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|CaH|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|CaH|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 78,
+      "n_donors": 63,
+      "estimate": -0.6944430402978232,
+      "sd_donor": 0.47369303991315265,
+      "boot_ci95": [
+        -0.811516796844855,
+        -0.5774540816340015
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.8137410875284146,
+        -0.5751449930672319
+      ],
+      "ci90": [
+        -0.7940964741500623,
+        -0.5947896064455841
+      ],
+      "dz": -1.4660190920794258,
+      "p_t": 3.098549048412384e-17,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.06986027944111776,
+      "random_set_sd_of_mean_contrast": 0.3700394019454815,
+      "predicted_sign": null
+    },
+    "qc_clean|Pu|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 41,
+      "n_donors": 39,
+      "estimate": -0.2772889590868875,
+      "sd_donor": 0.046064525215258605,
+      "boot_ci95": [
+        -0.2913246658794901,
+        -0.26297307011817705
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.2922213507438682,
+        -0.2623565674299068
+      ],
+      "ci90": [
+        -0.28972494253508807,
+        -0.2648529756386869
+      ],
+      "dz": -6.019577056121207,
+      "p_t": 1.142517213508543e-31,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07253461854004827,
+      "predicted_sign": "-"
+    },
+    "qc_clean|Pu|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 41,
+      "n_donors": 39,
+      "estimate": -0.9947352045595768,
+      "sd_donor": 0.2763445595306309,
+      "boot_ci95": [
+        -1.0803736747293062,
+        -0.910044414150539
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.0843157478497596,
+        -0.9051546612693939
+      ],
+      "ci90": [
+        -1.069339606803255,
+        -0.9201308023158985
+      ],
+      "dz": -3.5996192805428366,
+      "p_t": 1.491949003483394e-23,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.00998003992015968,
+      "random_set_sd_of_mean_contrast": 0.3591449289509033,
+      "predicted_sign": "-"
+    },
+    "qc_clean|Pu|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 41,
+      "n_donors": 39,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|Pu|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 41,
+      "n_donors": 39,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|Pu|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 41,
+      "n_donors": 39,
+      "estimate": -3.233336072723837,
+      "sd_donor": 0.42290031261540545,
+      "boot_ci95": [
+        -3.3654425676742252,
+        -3.096784413401135
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.3704244953293743,
+        -3.0962476501183
+      ],
+      "ci90": [
+        -3.347505952112542,
+        -3.1191661933351322
+      ],
+      "dz": -7.645622328173358,
+      "p_t": 1.5565608312562315e-35,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.48839750400377524,
+      "predicted_sign": "-"
+    },
+    "qc_clean|Pu|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 101,
+      "n_donors": 90,
+      "estimate": -0.217948513776325,
+      "sd_donor": 0.0486994025555906,
+      "boot_ci95": [
+        -0.22770558888676787,
+        -0.20773739469978397
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.22814840616986515,
+        -0.20774862138278483
+      ],
+      "ci90": [
+        -0.22648096833614229,
+        -0.2094160592165077
+      ],
+      "dz": -4.475383728322657,
+      "p_t": 7.329072770178084e-61,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.06703490999557908,
+      "predicted_sign": null
+    },
+    "qc_clean|Pu|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 101,
+      "n_donors": 90,
+      "estimate": -1.138371288575717,
+      "sd_donor": 0.2456298187294829,
+      "boot_ci95": [
+        -1.1898004667957647,
+        -1.0889287785167172
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.1898174581016279,
+        -1.086925119049806
+      ],
+      "ci90": [
+        -1.1814072429583826,
+        -1.0953353341930512
+      ],
+      "dz": -4.634499567128811,
+      "p_t": 3.7625182655692405e-62,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.32563049590038556,
+      "predicted_sign": null
+    },
+    "qc_clean|Pu|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 101,
+      "n_donors": 90,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|Pu|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 101,
+      "n_donors": 90,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|Pu|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 101,
+      "n_donors": 90,
+      "estimate": -3.5619972272289324,
+      "sd_donor": 0.43920074485019533,
+      "boot_ci95": [
+        -3.653489721053577,
+        -3.4712548500358285
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.653986042318008,
+        -3.470008412139857
+      ],
+      "ci90": [
+        -3.638948076755155,
+        -3.4850463777027096
+      ],
+      "dz": -8.110180296811372,
+      "p_t": 3.320075974315646e-83,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.46525191380743136,
+      "predicted_sign": "-"
+    },
+    "qc_clean|Pu|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 39,
+      "n_donors": 37,
+      "estimate": 0.020029403944470763,
+      "sd_donor": 0.04962320854088991,
+      "boot_ci95": [
+        0.004574999918290346,
+        0.0369856235708487
+      ],
+      "p_signflip": 0.015998400159984,
+      "ci95": [
+        0.0034842024755838037,
+        0.03657460541335772
+      ],
+      "ci90": [
+        0.006256262361279765,
+        0.033802545527661765
+      ],
+      "dz": 0.4036297638425854,
+      "p_t": 0.019043786733407477,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.718562874251497,
+      "random_set_sd_of_mean_contrast": 0.057489725508258156,
+      "predicted_sign": null
+    },
+    "qc_clean|Pu|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 39,
+      "n_donors": 37,
+      "estimate": -0.12226479645009455,
+      "sd_donor": 0.2524108077076476,
+      "boot_ci95": [
+        -0.1976447862580371,
+        -0.033001987011528074
+      ],
+      "p_signflip": 0.004899510048995101,
+      "ci95": [
+        -0.20642274973935645,
+        -0.038106843160832654
+      ],
+      "ci90": [
+        -0.19232253543769695,
+        -0.05220705746249214
+      ],
+      "dz": -0.4843881193538534,
+      "p_t": 0.005608276971807697,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.6646706586826348,
+      "random_set_sd_of_mean_contrast": 0.27042835233091483,
+      "predicted_sign": null
+    },
+    "qc_clean|Pu|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 39,
+      "n_donors": 37,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|Pu|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 39,
+      "n_donors": 37,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "qc_clean|Pu|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 39,
+      "n_donors": 37,
+      "estimate": -0.49081092603563153,
+      "sd_donor": 0.33566659878966615,
+      "boot_ci95": [
+        -0.6007993922751209,
+        -0.388994713145206
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.6027277421112145,
+        -0.3788941099600486
+      ],
+      "ci90": [
+        -0.5839766790334189,
+        -0.3976451730378442
+      ],
+      "dz": -1.462197692011594,
+      "p_t": 1.2905687418736097e-10,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.1536926147704591,
+      "random_set_sd_of_mean_contrast": 0.352713083975477,
+      "predicted_sign": null
+    },
+    "all_donors|CaH|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "estimate": -0.2781857391762037,
+      "sd_donor": 0.05733393178403336,
+      "boot_ci95": [
+        -0.29126159377836675,
+        -0.26655915206445197
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.2908633125584373,
+        -0.26550816579397013
+      ],
+      "ci90": [
+        -0.2887869397390431,
+        -0.2675845386133643
+      ],
+      "dz": -4.852026200192925,
+      "p_t": 1.426164187840946e-57,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07636841974431145,
+      "predicted_sign": "-"
+    },
+    "all_donors|CaH|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "estimate": -1.105482155825983,
+      "sd_donor": 0.25226374330018647,
+      "boot_ci95": [
+        -1.161791025380374,
+        -1.0533282883059638
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.1612622500538077,
+        -1.0497020615981585
+      ],
+      "ci90": [
+        -1.1521264108812883,
+        -1.0588379007706779
+      ],
+      "dz": -4.382247489725432,
+      "p_t": 3.4426951826839893e-54,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.00998003992015968,
+      "random_set_sd_of_mean_contrast": 0.370516420120971,
+      "predicted_sign": "-"
+    },
+    "all_donors|CaH|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|CaH|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|CaH|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "estimate": -3.301220584500747,
+      "sd_donor": 0.393463769361441,
+      "boot_ci95": [
+        -3.3891409795998446,
+        -3.2186127904618105
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.3882225683890916,
+        -3.2142186006124027
+      ],
+      "ci90": [
+        -3.373973109984671,
+        -3.2284680590168233
+      ],
+      "dz": -8.390151372408072,
+      "p_t": 3.913521439088076e-76,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.5005088120146118,
+      "predicted_sign": "-"
+    },
+    "all_donors|CaH|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 320,
+      "n_donors": 167,
+      "estimate": -0.21352086529766548,
+      "sd_donor": 0.05605382331601148,
+      "boot_ci95": [
+        -0.2223332635228492,
+        -0.20548581711743782
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.22208479032326361,
+        -0.20495694027206734
+      ],
+      "ci90": [
+        -0.22069558192327532,
+        -0.20634614867205564
+      ],
+      "dz": -3.8092114447557117,
+      "p_t": 6.051654173045096e-101,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.06543813266233178,
+      "predicted_sign": null
+    },
+    "all_donors|CaH|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 320,
+      "n_donors": 167,
+      "estimate": -1.2230771294338034,
+      "sd_donor": 0.2274459188087737,
+      "boot_ci95": [
+        -1.2595727264992924,
+        -1.1900381102324225
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.2578264057690758,
+        -1.188327853098531
+      ],
+      "ci90": [
+        -1.2521895060491248,
+        -1.193964752818482
+      ],
+      "dz": -5.377441529131642,
+      "p_t": 1.2250454640742218e-124,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.342602505687311,
+      "predicted_sign": null
+    },
+    "all_donors|CaH|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 320,
+      "n_donors": 167,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|CaH|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 320,
+      "n_donors": 167,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|CaH|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 320,
+      "n_donors": 167,
+      "estimate": -3.8052936780389977,
+      "sd_donor": 0.4421664915626825,
+      "boot_ci95": [
+        -3.8708885969245497,
+        -3.7383063454135304
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.8728480473676807,
+        -3.7377393087103146
+      ],
+      "ci90": [
+        -3.8618896261943516,
+        -3.7486977298836437
+      ],
+      "dz": -8.606020018818072,
+      "p_t": 8.314614524352567e-158,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.5040010890018561,
+      "predicted_sign": "-"
+    },
+    "all_donors|CaH|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "estimate": 0.05548961809773185,
+      "sd_donor": 0.052875910988684875,
+      "boot_ci95": [
+        0.043976282258756515,
+        0.06721829734425935
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        0.0437977940617221,
+        0.0671814421337416
+      ],
+      "ci90": [
+        0.04571271775457418,
+        0.06526651844088951
+      ],
+      "dz": 1.0494309612860626,
+      "p_t": 1.1760236564425671e-14,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.3532934131736527,
+      "random_set_sd_of_mean_contrast": 0.05898063191741167,
+      "predicted_sign": null
+    },
+    "all_donors|CaH|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "estimate": -0.11155034320896227,
+      "sd_donor": 0.3183710012906679,
+      "boot_ci95": [
+        -0.17864930148358324,
+        -0.042877051988792055
+      ],
+      "p_signflip": 0.0022997700229977,
+      "ci95": [
+        -0.18194795254859675,
+        -0.041152733869327815
+      ],
+      "ci90": [
+        -0.17041801080217453,
+        -0.052682675615750026
+      ],
+      "dz": -0.35037846649581783,
+      "p_t": 0.0022728546441241814,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.6487025948103793,
+      "random_set_sd_of_mean_contrast": 0.3047115057498396,
+      "predicted_sign": null
+    },
+    "all_donors|CaH|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|CaH|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|CaH|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 97,
+      "n_donors": 81,
+      "estimate": -0.7179915703138031,
+      "sd_donor": 0.45245130705732167,
+      "boot_ci95": [
+        -0.8168081419471939,
+        -0.6210866032281659
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.8180367698775297,
+        -0.6179463707500765
+      ],
+      "ci90": [
+        -0.8016510526095781,
+        -0.6343320880180281
+      ],
+      "dz": -1.5868924658070218,
+      "p_t": 1.0259880975354851e-23,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.06986027944111776,
+      "random_set_sd_of_mean_contrast": 0.38769225440183286,
+      "predicted_sign": null
+    },
+    "all_donors|Pu|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 62,
+      "n_donors": 60,
+      "estimate": -0.27767426951284757,
+      "sd_donor": 0.047130601943562785,
+      "boot_ci95": [
+        -0.2892310193046596,
+        -0.26531021758419493
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.2898493950201567,
+        -0.2654991440055384
+      ],
+      "ci90": [
+        -0.28784209279872286,
+        -0.2675064462269723
+      ],
+      "dz": -5.891591833377231,
+      "p_t": 1.0082881751862064e-47,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07243602491456407,
+      "predicted_sign": "-"
+    },
+    "all_donors|Pu|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 62,
+      "n_donors": 60,
+      "estimate": -0.9634388082182214,
+      "sd_donor": 0.2895278969986279,
+      "boot_ci95": [
+        -1.0368459901764442,
+        -0.8895958010035478
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.0382317949075635,
+        -0.8886458215288792
+      ],
+      "ci90": [
+        -1.025900741051974,
+        -0.9009768753844687
+      ],
+      "dz": -3.3276199571980696,
+      "p_t": 8.342254323848413e-34,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.00998003992015968,
+      "random_set_sd_of_mean_contrast": 0.3672437287474962,
+      "predicted_sign": "-"
+    },
+    "all_donors|Pu|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 62,
+      "n_donors": 60,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|Pu|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 62,
+      "n_donors": 60,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|Pu|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 62,
+      "n_donors": 60,
+      "estimate": -3.189586882763048,
+      "sd_donor": 0.40905835624613046,
+      "boot_ci95": [
+        -3.2911702249191253,
+        -3.0882950428233533
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.2952578613148176,
+        -3.083915904211278
+      ],
+      "ci90": [
+        -3.2778359801308645,
+        -3.101337785395231
+      ],
+      "dz": -7.797388402069148,
+      "p_t": 9.379140517373552e-55,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.48729034210193595,
+      "predicted_sign": "-"
+    },
+    "all_donors|Pu|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 152,
+      "n_donors": 139,
+      "estimate": -0.22717866196192607,
+      "sd_donor": 0.05011844506498089,
+      "boot_ci95": [
+        -0.23537457379269353,
+        -0.21875914705749197
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.23558416157804077,
+        -0.21877316234581137
+      ],
+      "ci90": [
+        -0.23421817719975413,
+        -0.220139146724098
+      ],
+      "dz": -4.532835399569527,
+      "p_t": 4.2837549186388105e-94,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.0668351297546445,
+      "predicted_sign": null
+    },
+    "all_donors|Pu|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 152,
+      "n_donors": 139,
+      "estimate": -1.1436619437620756,
+      "sd_donor": 0.2614947972258885,
+      "boot_ci95": [
+        -1.1866280239156446,
+        -1.101499098585076
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.1875179415857988,
+        -1.0998059459383525
+      ],
+      "ci90": [
+        -1.1803908687576081,
+        -1.1069330187665432
+      ],
+      "dz": -4.3735552519392575,
+      "p_t": 4.722453197737853e-92,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.3139231584736227,
+      "predicted_sign": null
+    },
+    "all_donors|Pu|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 152,
+      "n_donors": 139,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|Pu|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 152,
+      "n_donors": 139,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|Pu|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 152,
+      "n_donors": 139,
+      "estimate": -3.5480928071078477,
+      "sd_donor": 0.41312109257367646,
+      "boot_ci95": [
+        -3.617311208688425,
+        -3.479183337570158
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.6173784599355576,
+        -3.4788071542801378
+      ],
+      "ci90": [
+        -3.606118793797379,
+        -3.4900668204183165
+      ],
+      "dz": -8.588505575940975,
+      "p_t": 2.1699028236557282e-131,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.4686099746927475,
+      "predicted_sign": "-"
+    },
+    "all_donors|Pu|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 59,
+      "n_donors": 57,
+      "estimate": 0.022900383808331235,
+      "sd_donor": 0.0467146563283892,
+      "boot_ci95": [
+        0.011085331755024819,
+        0.03521703284600926
+      ],
+      "p_signflip": 0.00029997000299970003,
+      "ci95": [
+        0.010505317065300373,
+        0.0352954505513621
+      ],
+      "ci90": [
+        0.0125516397054495,
+        0.03324912791121297
+      ],
+      "dz": 0.4902183941448442,
+      "p_t": 0.0004916913828012626,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.6646706586826348,
+      "random_set_sd_of_mean_contrast": 0.05294109915994735,
+      "predicted_sign": null
+    },
+    "all_donors|Pu|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 59,
+      "n_donors": 57,
+      "estimate": -0.14903728356581827,
+      "sd_donor": 0.26748957207728347,
+      "boot_ci95": [
+        -0.21602535578439666,
+        -0.07736682518529746
+      ],
+      "p_signflip": 0.00019998000199980003,
+      "ci95": [
+        -0.2200118204575257,
+        -0.07806274667411085
+      ],
+      "ci90": [
+        -0.20829451350576927,
+        -0.08978005362586727
+      ],
+      "dz": -0.5571704437239079,
+      "p_t": 9.451940281247436e-05,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.562874251497006,
+      "random_set_sd_of_mean_contrast": 0.2704425125388551,
+      "predicted_sign": null
+    },
+    "all_donors|Pu|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 59,
+      "n_donors": 57,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|Pu|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 59,
+      "n_donors": 57,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "all_donors|Pu|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 59,
+      "n_donors": 57,
+      "estimate": -0.5152761310713422,
+      "sd_donor": 0.3398134774343531,
+      "boot_ci95": [
+        -0.6032500077345351,
+        -0.4320092763418897
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.6054407831105464,
+        -0.42511147903213803
+      ],
+      "ci90": [
+        -0.5905553474260044,
+        -0.43999691471668007
+      ],
+      "dz": -1.516349895718559,
+      "p_t": 2.714855491959126e-16,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.16367265469061876,
+      "random_set_sd_of_mean_contrast": 0.382020528311496,
+      "predicted_sign": null
+    },
+    "min20|CaH|CHOL_minus_PROJ": {
+      "status": "too few donors",
+      "n_donors": 12
+    },
+    "min20|CaH|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 257,
+      "n_donors": 135,
+      "estimate": -0.20992130152514502,
+      "sd_donor": 0.05047051081293156,
+      "boot_ci95": [
+        -0.2190853925656883,
+        -0.20193413244252512
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.2185126007369459,
+        -0.20133000231334414
+      ],
+      "ci90": [
+        -0.21711597367825874,
+        -0.2027266293720313
+      ],
+      "dz": -4.1592862474330055,
+      "p_t": 1.1514979220388188e-86,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.007984031936127744,
+      "random_set_sd_of_mean_contrast": 0.07404804235137775,
+      "predicted_sign": null
+    },
+    "min20|CaH|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 257,
+      "n_donors": 135,
+      "estimate": -1.16811026928403,
+      "sd_donor": 0.23129494292402722,
+      "boot_ci95": [
+        -1.2101122147128858,
+        -1.131219705111182
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.2074822516323358,
+        -1.128738286935724
+      ],
+      "ci90": [
+        -1.2010818255097924,
+        -1.1351387130582675
+      ],
+      "dz": -5.050306135174411,
+      "p_t": 1.8789810787229055e-97,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.007984031936127744,
+      "random_set_sd_of_mean_contrast": 0.35989911926353,
+      "predicted_sign": null
+    },
+    "min20|CaH|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 257,
+      "n_donors": 135,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "min20|CaH|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 257,
+      "n_donors": 135,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "min20|CaH|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 257,
+      "n_donors": 135,
+      "estimate": -3.793305748211077,
+      "sd_donor": 0.4384478758137125,
+      "boot_ci95": [
+        -3.8674783933190797,
+        -3.7203022201614573
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.8679401600531893,
+        -3.7186713363689643
+      ],
+      "ci90": [
+        -3.855807368898073,
+        -3.7308041275240806
+      ],
+      "dz": -8.651668664538757,
+      "p_t": 4.670317703146239e-128,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.5132303310472738,
+      "predicted_sign": "-"
+    },
+    "min20|CaH|PV_minus_CHOL": {
+      "status": "too few donors",
+      "n_donors": 12
+    },
+    "min20|Pu|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 19,
+      "n_donors": 19,
+      "estimate": -0.28504622100528915,
+      "sd_donor": 0.03998992947626572,
+      "boot_ci95": [
+        -0.30288952449748385,
+        -0.26753991786868947
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.30432075003488934,
+        -0.26577169197568895
+      ],
+      "ci90": [
+        -0.30095507373030006,
+        -0.26913736828027823
+      ],
+      "dz": -7.127950079893637,
+      "p_t": 4.3149810658180155e-17,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07554287191235476,
+      "predicted_sign": "-"
+    },
+    "min20|Pu|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 19,
+      "n_donors": 19,
+      "estimate": -0.9936188007153962,
+      "sd_donor": 0.2543066208227418,
+      "boot_ci95": [
+        -1.1044628782215873,
+        -0.8832620272893654
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.1161906684246559,
+        -0.8710469330061366
+      ],
+      "ci90": [
+        -1.0947874356854919,
+        -0.8924501657453007
+      ],
+      "dz": -3.9071684311670904,
+      "p_t": 1.51296879343951e-12,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.005988023952095809,
+      "random_set_sd_of_mean_contrast": 0.35561357353857176,
+      "predicted_sign": "-"
+    },
+    "min20|Pu|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 19,
+      "n_donors": 19,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "min20|Pu|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 19,
+      "n_donors": 19,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "min20|Pu|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 19,
+      "n_donors": 19,
+      "estimate": -3.142696561361614,
+      "sd_donor": 0.4783069416865961,
+      "boot_ci95": [
+        -3.345748605319073,
+        -2.9307593683801207
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.373233127775646,
+        -2.912159994947582
+      ],
+      "ci90": [
+        -3.3329773343536897,
+        -2.9524157883695383
+      ],
+      "dz": -6.570459860523667,
+      "p_t": 1.818082406331144e-16,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.4806857886515615,
+      "predicted_sign": "-"
+    },
+    "min20|Pu|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 100,
+      "n_donors": 94,
+      "estimate": -0.22858278395399192,
+      "sd_donor": 0.05174969515095483,
+      "boot_ci95": [
+        -0.23874594488907697,
+        -0.21815051376732306
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.23918214710762434,
+        -0.2179834208003595
+      ],
+      "ci90": [
+        -0.2374506481861815,
+        -0.21971491972180235
+      ],
+      "dz": -4.41708464730491,
+      "p_t": 5.182027321749291e-63,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.06526316592657318,
+      "predicted_sign": null
+    },
+    "min20|Pu|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 100,
+      "n_donors": 94,
+      "estimate": -1.113757761403893,
+      "sd_donor": 0.20007068533969052,
+      "boot_ci95": [
+        -1.1530821812292593,
+        -1.0746392087315098
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.15473620280583,
+        -1.072779320001956
+      ],
+      "ci90": [
+        -1.1480420150455448,
+        -1.079473507762241
+      ],
+      "dz": -5.566821343731074,
+      "p_t": 5.38383813599233e-72,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.3329874862228462,
+      "predicted_sign": null
+    },
+    "min20|Pu|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 100,
+      "n_donors": 94,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "min20|Pu|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 100,
+      "n_donors": 94,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "min20|Pu|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 100,
+      "n_donors": 94,
+      "estimate": -3.519838428685058,
+      "sd_donor": 0.42607492615876597,
+      "boot_ci95": [
+        -3.6025588840363216,
+        -3.43512102022287
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.6071070176079543,
+        -3.432569839762162
+      ],
+      "ci90": [
+        -3.592850928312245,
+        -3.446825929057871
+      ],
+      "dz": -8.261078539443272,
+      "p_t": 1.3443780370203023e-87,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.4945643962877135,
+      "predicted_sign": "-"
+    },
+    "min20|Pu|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 16,
+      "n_donors": 16,
+      "estimate": 0.006912240415811566,
+      "sd_donor": 0.03985629302419972,
+      "boot_ci95": [
+        -0.010507363731413952,
+        0.026569874221831644
+      ],
+      "p_signflip": 0.5162483751624838,
+      "ci95": [
+        -0.01432567899771586,
+        0.02815015982933899
+      ],
+      "ci90": [
+        -0.010555281749853436,
+        0.024379762581476568
+      ],
+      "dz": 0.17342908462697798,
+      "p_t": 0.49846298565432656,
+      "ci_basis": "t",
+      "outcome": "equivalent",
+      "set_level_p": 0.9161676646706587,
+      "random_set_sd_of_mean_contrast": 0.054639207326585386,
+      "predicted_sign": null
+    },
+    "min20|Pu|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 16,
+      "n_donors": 16,
+      "estimate": -0.05051868742704385,
+      "sd_donor": 0.16459055289931213,
+      "boot_ci95": [
+        -0.12496562155336129,
+        0.029548706389963594
+      ],
+      "p_signflip": 0.24127587241275872,
+      "ci95": [
+        -0.138222802222193,
+        0.03718542736810529
+      ],
+      "ci90": [
+        -0.12265256925298719,
+        0.021615194398899487
+      ],
+      "dz": -0.30693552295160303,
+      "p_t": 0.23846249123427862,
+      "ci_basis": "t",
+      "outcome": "inconclusive",
+      "set_level_p": 0.8343313373253493,
+      "random_set_sd_of_mean_contrast": 0.2720415265878241,
+      "predicted_sign": null
+    },
+    "min20|Pu|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 16,
+      "n_donors": 16,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "min20|Pu|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 16,
+      "n_donors": 16,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "min20|Pu|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 16,
+      "n_donors": 16,
+      "estimate": -0.41668990340828915,
+      "sd_donor": 0.3051769371913532,
+      "boot_ci95": [
+        -0.5637424251936377,
+        -0.2764190958559516
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.5793072144312131,
+        -0.25407259238536517
+      ],
+      "ci90": [
+        -0.5504375379814057,
+        -0.2829422688351726
+      ],
+      "dz": -1.3654043036253904,
+      "p_t": 6.561359220234987e-05,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.2215568862275449,
+      "random_set_sd_of_mean_contrast": 0.3544357815058418,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|CaH|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -0.28443480507532753,
+      "sd_donor": 0.060233993472654915,
+      "boot_ci95": [
+        -0.2992659965012815,
+        -0.27028090723950143
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.2992659965012815,
+        -0.27028090723950143
+      ],
+      "ci90": [
+        -0.2967501817630535,
+        -0.27262856602259683
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.06897819957993391,
+      "predicted_sign": "-"
+    },
+    "nuclei_weighted|CaH|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -1.1225308646349488,
+      "sd_donor": 0.2624842327252897,
+      "boot_ci95": [
+        -1.1808292347733544,
+        -1.0650380134043713
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.1808292347733544,
+        -1.0650380134043713
+      ],
+      "ci90": [
+        -1.17131026832096,
+        -1.0745630046057022
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.007984031936127744,
+      "random_set_sd_of_mean_contrast": 0.3665098378436867,
+      "predicted_sign": "-"
+    },
+    "nuclei_weighted|CaH|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|CaH|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|CaH|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -3.3384109533693254,
+      "sd_donor": 0.40673648314731947,
+      "boot_ci95": [
+        -3.4476224104652196,
+        -3.2339369922951
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.4476224104652196,
+        -3.2339369922951
+      ],
+      "ci90": [
+        -3.4318402588148946,
+        -3.2489117938831833
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.505559062051831,
+      "predicted_sign": "-"
+    },
+    "nuclei_weighted|CaH|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "estimate": -0.19856907997039513,
+      "sd_donor": 0.05843257222619326,
+      "boot_ci95": [
+        -0.20553199982462628,
+        -0.1917528186330105
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.20553199982462628,
+        -0.1917528186330105
+      ],
+      "ci90": [
+        -0.20425007552201355,
+        -0.19292396910979417
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.005988023952095809,
+      "random_set_sd_of_mean_contrast": 0.06712592181396441,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|CaH|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "estimate": -1.1550438252274873,
+      "sd_donor": 0.22646827750591586,
+      "boot_ci95": [
+        -1.182741101107145,
+        -1.1289898780929706
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.182741101107145,
+        -1.1289898780929706
+      ],
+      "ci90": [
+        -1.17807569779849,
+        -1.1329345925486534
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.3334244301144312,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|CaH|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|CaH|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|CaH|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 279,
+      "n_donors": 140,
+      "estimate": -3.8557744150147375,
+      "sd_donor": 0.4474125620984362,
+      "boot_ci95": [
+        -3.9255405996111534,
+        -3.783691202714527
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.9255405996111534,
+        -3.783691202714527
+      ],
+      "ci90": [
+        -3.9150788404475843,
+        -3.79562017989789
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.5024046100317047,
+      "predicted_sign": "-"
+    },
+    "nuclei_weighted|CaH|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": 0.04688098494673663,
+      "sd_donor": 0.05689125301249872,
+      "boot_ci95": [
+        0.034603404264624535,
+        0.06018956798343113
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        0.034603404264624535,
+        0.06018956798343113
+      ],
+      "ci90": [
+        0.03652279830513557,
+        0.058093296197777096
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.43912175648702595,
+      "random_set_sd_of_mean_contrast": 0.060757886881694985,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|CaH|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -0.08087167452664219,
+      "sd_donor": 0.33138191683015444,
+      "boot_ci95": [
+        -0.15835961339781895,
+        -0.0064188675017518735
+      ],
+      "p_signflip": 0.0413958604139586,
+      "ci95": [
+        -0.15835961339781895,
+        -0.0064188675017518735
+      ],
+      "ci90": [
+        -0.14494817731234252,
+        -0.018295696321225817
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.7445109780439122,
+      "random_set_sd_of_mean_contrast": 0.3275565778045393,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|CaH|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|CaH|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|CaH|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 82,
+      "n_donors": 67,
+      "estimate": -0.7111079318727382,
+      "sd_donor": 0.47805978379156916,
+      "boot_ci95": [
+        -0.8296712335092149,
+        -0.5942922640809735
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.8296712335092149,
+        -0.5942922640809735
+      ],
+      "ci90": [
+        -0.8105044689151764,
+        -0.6116267112535311
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.07984031936127745,
+      "random_set_sd_of_mean_contrast": 0.3773428498847963,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|Pu|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "estimate": -0.2773991777043165,
+      "sd_donor": 0.044768837931418705,
+      "boot_ci95": [
+        -0.2901939536600472,
+        -0.2642732495587819
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.2901939536600472,
+        -0.2642732495587819
+      ],
+      "ci90": [
+        -0.2881574046044628,
+        -0.2663827872021551
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07055129964061621,
+      "predicted_sign": "-"
+    },
+    "nuclei_weighted|Pu|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "estimate": -0.9760286872861916,
+      "sd_donor": 0.2989898957944995,
+      "boot_ci95": [
+        -1.0531238201053292,
+        -0.8985299835959897
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.0531238201053292,
+        -0.8985299835959897
+      ],
+      "ci90": [
+        -1.0410187169847511,
+        -0.9119643159074919
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.013972055888223553,
+      "random_set_sd_of_mean_contrast": 0.3448312890989727,
+      "predicted_sign": "-"
+    },
+    "nuclei_weighted|Pu|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|Pu|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|Pu|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 53,
+      "n_donors": 51,
+      "estimate": -3.2014166478957673,
+      "sd_donor": 0.42373310297643835,
+      "boot_ci95": [
+        -3.33528835779773,
+        -3.0616293546481086
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.33528835779773,
+        -3.0616293546481086
+      ],
+      "ci90": [
+        -3.3161607555871826,
+        -3.0848767171842644
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.5058569870493536,
+      "predicted_sign": "-"
+    },
+    "nuclei_weighted|Pu|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "estimate": -0.22477134855714523,
+      "sd_donor": 0.05032861867385124,
+      "boot_ci95": [
+        -0.23318041750879673,
+        -0.2143074158999969
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.23318041750879673,
+        -0.2143074158999969
+      ],
+      "ci90": [
+        -0.23188733668373343,
+        -0.21642461130967372
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.06609639978574132,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|Pu|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "estimate": -1.129432306003767,
+      "sd_donor": 0.2565852261309303,
+      "boot_ci95": [
+        -1.1683069690496863,
+        -1.0888142304974056
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.1683069690496863,
+        -1.0888142304974056
+      ],
+      "ci90": [
+        -1.1633867890443037,
+        -1.09604753719503
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.31301960173911064,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|Pu|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|Pu|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|Pu|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 124,
+      "n_donors": 113,
+      "estimate": -3.5000846653585826,
+      "sd_donor": 0.44253279890194025,
+      "boot_ci95": [
+        -3.5777703819628583,
+        -3.4198838938322464
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.5777703819628583,
+        -3.4198838938322464
+      ],
+      "ci90": [
+        -3.56542298749462,
+        -3.4328245608042236
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.46362401733200237,
+      "predicted_sign": "-"
+    },
+    "nuclei_weighted|Pu|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "estimate": 0.01776072442300854,
+      "sd_donor": 0.04705581544219011,
+      "boot_ci95": [
+        0.0057196573022168734,
+        0.030838328592821554
+      ],
+      "p_signflip": 0.005599440055994401,
+      "ci95": [
+        0.0057196573022168734,
+        0.030838328592821554
+      ],
+      "ci90": [
+        0.007551967706413526,
+        0.028577817856282828
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.7704590818363274,
+      "random_set_sd_of_mean_contrast": 0.055697640698804396,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|Pu|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "estimate": -0.11574203277685309,
+      "sd_donor": 0.25908087573731925,
+      "boot_ci95": [
+        -0.19172137839521983,
+        -0.030563875610912523
+      ],
+      "p_signflip": 0.0033996600339966003,
+      "ci95": [
+        -0.19172137839521983,
+        -0.030563875610912523
+      ],
+      "ci90": [
+        -0.18089268270063055,
+        -0.04733030494830798
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.6866267465069861,
+      "random_set_sd_of_mean_contrast": 0.28625719571276126,
+      "predicted_sign": null
+    },
+    "nuclei_weighted|Pu|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|Pu|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "nuclei_weighted|Pu|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 50,
+      "n_donors": 48,
+      "estimate": -0.49349141734338575,
+      "sd_donor": 0.3420854366748085,
+      "boot_ci95": [
+        -0.5929436497448799,
+        -0.3948851176059021
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.5929436497448799,
+        -0.3948851176059021
+      ],
+      "ci90": [
+        -0.5802888570251282,
+        -0.4121426064601225
+      ],
+      "ci_basis": "bootstrap",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.17964071856287425,
+      "random_set_sd_of_mean_contrast": 0.3635193643109245,
+      "predicted_sign": null
+    },
+    "short_pmi|CaH|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "estimate": -0.2842317883746933,
+      "sd_donor": 0.061059466200142076,
+      "boot_ci95": [
+        -0.3012552938028121,
+        -0.2696647587156314
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.3008978144546159,
+        -0.26756576229477075
+      ],
+      "ci90": [
+        -0.29814225606444383,
+        -0.2703213206849428
+      ],
+      "dz": -4.654999561297048,
+      "p_t": 8.362366167793669e-38,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.0697909338128235,
+      "predicted_sign": "-"
+    },
+    "short_pmi|CaH|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "estimate": -1.1265451498021837,
+      "sd_donor": 0.27890995317875894,
+      "boot_ci95": [
+        -1.2027156043383416,
+        -1.0532100801657163
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.2026729125047073,
+        -1.05041738709966
+      ],
+      "ci90": [
+        -1.1900859590081758,
+        -1.0630043405961915
+      ],
+      "dz": -4.039099849119255,
+      "p_t": 1.070060315078857e-34,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.007984031936127744,
+      "random_set_sd_of_mean_contrast": 0.35614559192137946,
+      "predicted_sign": "-"
+    },
+    "short_pmi|CaH|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|CaH|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|CaH|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "estimate": -3.2762998223448423,
+      "sd_donor": 0.3750012074462902,
+      "boot_ci95": [
+        -3.3749577486160804,
+        -3.177145773828305
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.3786554486258953,
+        -3.1739441960637893
+      ],
+      "ci90": [
+        -3.3617319838822604,
+        -3.1908676608074242
+      ],
+      "dz": -8.736771395100355,
+      "p_t": 6.11873636946436e-52,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.49071466760815213,
+      "predicted_sign": "-"
+    },
+    "short_pmi|CaH|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 216,
+      "n_donors": 107,
+      "estimate": -0.21592616981987048,
+      "sd_donor": 0.05609243050385753,
+      "boot_ci95": [
+        -0.22707137282465317,
+        -0.20580428238826476
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.22667712055369443,
+        -0.20517521908604652
+      ],
+      "ci90": [
+        -0.22492429329921648,
+        -0.20692804634052447
+      ],
+      "dz": -3.8494707375003303,
+      "p_t": 1.3927363538243745e-65,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.06996798388187653,
+      "predicted_sign": null
+    },
+    "short_pmi|CaH|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 216,
+      "n_donors": 107,
+      "estimate": -1.2049469963288901,
+      "sd_donor": 0.1898859024665232,
+      "boot_ci95": [
+        -1.2402307358031017,
+        -1.168964389993769
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.2413414610387925,
+        -1.1685525316189878
+      ],
+      "ci90": [
+        -1.2354077337587528,
+        -1.1744862588990275
+      ],
+      "dz": -6.345636936061231,
+      "p_t": 1.136349039131834e-87,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.007984031936127744,
+      "random_set_sd_of_mean_contrast": 0.3490437853361671,
+      "predicted_sign": null
+    },
+    "short_pmi|CaH|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 216,
+      "n_donors": 107,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|CaH|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 216,
+      "n_donors": 107,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|CaH|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 216,
+      "n_donors": 107,
+      "estimate": -3.7575206262675023,
+      "sd_donor": 0.43006710678495885,
+      "boot_ci95": [
+        -3.8378182976967037,
+        -3.67808634026063
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.839949400270535,
+        -3.6750918522644693
+      ],
+      "ci90": [
+        -3.826510272401485,
+        -3.6885309801335198
+      ],
+      "dz": -8.737056536031082,
+      "p_t": 3.920901249056479e-102,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.4791576262288947,
+      "predicted_sign": "-"
+    },
+    "short_pmi|CaH|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "estimate": 0.050161446545538065,
+      "sd_donor": 0.0560437895649091,
+      "boot_ci95": [
+        0.03565203798584306,
+        0.06510479877450133
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        0.0348644366528395,
+        0.06545845643823663
+      ],
+      "ci90": [
+        0.03739364210063071,
+        0.06292925099044543
+      ],
+      "dz": 0.8950402343410737,
+      "p_t": 2.1593222540735413e-08,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.40718562874251496,
+      "random_set_sd_of_mean_contrast": 0.05756554219341046,
+      "predicted_sign": null
+    },
+    "short_pmi|CaH|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "estimate": -0.04259032551379658,
+      "sd_donor": 0.3283193644081463,
+      "boot_ci95": [
+        -0.1279843653989136,
+        0.044891990848159286
+      ],
+      "p_signflip": 0.34106589341065896,
+      "ci95": [
+        -0.13220426140760616,
+        0.047023610380012994
+      ],
+      "ci90": [
+        -0.11738750594686617,
+        0.032206854919273005
+      ],
+      "dz": -0.12972224647965305,
+      "p_t": 0.34478590090148165,
+      "ci_basis": "t",
+      "outcome": "inconclusive",
+      "set_level_p": 0.8942115768463074,
+      "random_set_sd_of_mean_contrast": 0.3097735307424528,
+      "predicted_sign": null
+    },
+    "short_pmi|CaH|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|CaH|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|CaH|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 67,
+      "n_donors": 54,
+      "estimate": -0.6777920829660566,
+      "sd_donor": 0.4725095349362018,
+      "boot_ci95": [
+        -0.8043588345766819,
+        -0.5543535605104434
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.8067623593593425,
+        -0.5488218065727708
+      ],
+      "ci90": [
+        -0.7854384321379362,
+        -0.5701457337941771
+      ],
+      "dz": -1.4344516519811015,
+      "p_t": 1.2905061351963337e-14,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.07385229540918163,
+      "random_set_sd_of_mean_contrast": 0.37581834119709173,
+      "predicted_sign": null
+    },
+    "short_pmi|Pu|CHOL_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 386,
+      "n_pairs": 44,
+      "n_donors": 43,
+      "estimate": -0.27936898230239016,
+      "sd_donor": 0.04426432324185874,
+      "boot_ci95": [
+        -0.292380657115054,
+        -0.266513069585035
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.2929915302669622,
+        -0.26574643433781814
+      ],
+      "ci90": [
+        -0.29072257449428557,
+        -0.26801539011049474
+      ],
+      "dz": -6.311380403941287,
+      "p_t": 1.127167985502791e-35,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.07003510093924331,
+      "predicted_sign": "-"
+    },
+    "short_pmi|Pu|CHOL_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 44,
+      "n_donors": 43,
+      "estimate": -0.9129124811547935,
+      "sd_donor": 0.294214070283671,
+      "boot_ci95": [
+        -0.9988381618991959,
+        -0.824938261760632
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.0034582071651517,
+        -0.8223667551444354
+      ],
+      "ci90": [
+        -0.9883770161679393,
+        -0.8374479461416477
+      ],
+      "dz": -3.1028851892589464,
+      "p_t": 2.2787639350362327e-23,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.027944111776447105,
+      "random_set_sd_of_mean_contrast": 0.3639083137049732,
+      "predicted_sign": "-"
+    },
+    "short_pmi|Pu|CHOL_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 1,
+      "n_pairs": 44,
+      "n_donors": 43,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|Pu|CHOL_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 44,
+      "n_donors": 43,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|Pu|CHOL_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 9,
+      "n_pairs": 44,
+      "n_donors": 43,
+      "estimate": -3.184625187564133,
+      "sd_donor": 0.43622683815966967,
+      "boot_ci95": [
+        -3.3153835849261557,
+        -3.057030783103491
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.318875992524913,
+        -3.050374382603353
+      ],
+      "ci90": [
+        -3.296515334320997,
+        -3.0727350408072693
+      ],
+      "dz": -7.3003880297674,
+      "p_t": 2.823123135154103e-38,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.47974770238689135,
+      "predicted_sign": "-"
+    },
+    "short_pmi|Pu|PV_minus_PROJ|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 388,
+      "n_pairs": 92,
+      "n_donors": 84,
+      "estimate": -0.2273444879678029,
+      "sd_donor": 0.05378380523851103,
+      "boot_ci95": [
+        -0.23849618950621015,
+        -0.2152463758171702
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.23901628921725324,
+        -0.21567268671835257
+      ],
+      "ci90": [
+        -0.23710592702198396,
+        -0.21758304891362185
+      ],
+      "dz": -4.227006381560681,
+      "p_t": 6.394401896661464e-55,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.003992015968063872,
+      "random_set_sd_of_mean_contrast": 0.0622183020523756,
+      "predicted_sign": null
+    },
+    "short_pmi|Pu|PV_minus_PROJ|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 92,
+      "n_donors": 84,
+      "estimate": -1.121934707577196,
+      "sd_donor": 0.2387816079454359,
+      "boot_ci95": [
+        -1.173480053080311,
+        -1.0720270222110821
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -1.1737534931317686,
+        -1.0701159220226233
+      ],
+      "ci90": [
+        -1.1652721416408935,
+        -1.0785972735134983
+      ],
+      "dz": -4.698580921833686,
+      "p_t": 1.4864262419217902e-58,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.005988023952095809,
+      "random_set_sd_of_mean_contrast": 0.3410686054456536,
+      "predicted_sign": null
+    },
+    "short_pmi|Pu|PV_minus_PROJ|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 92,
+      "n_donors": 84,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|Pu|PV_minus_PROJ|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 92,
+      "n_donors": 84,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|Pu|PV_minus_PROJ|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 92,
+      "n_donors": 84,
+      "estimate": -3.5380013359801152,
+      "sd_donor": 0.4670022563937708,
+      "boot_ci95": [
+        -3.6339938597300634,
+        -3.4354795633240665
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -3.6393470383806963,
+        -3.436655633579534
+      ],
+      "ci90": [
+        -3.622759453107326,
+        -3.4532432188529043
+      ],
+      "dz": -7.575983386677503,
+      "p_t": 2.6778411910114455e-75,
+      "ci_basis": "t",
+      "outcome": "supported",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.001996007984031936,
+      "random_set_sd_of_mean_contrast": 0.4739066963026145,
+      "predicted_sign": "-"
+    },
+    "short_pmi|Pu|PV_minus_CHOL|cilia_primary": {
+      "gene_set": "cilia_primary",
+      "role": "primary",
+      "n_set_genes_listed": 483,
+      "n_set_genes_used": 401,
+      "n_pairs": 42,
+      "n_donors": 41,
+      "estimate": 0.022550069870720245,
+      "sd_donor": 0.04788546848454315,
+      "boot_ci95": [
+        0.008319260762407564,
+        0.03723630076306945
+      ],
+      "p_signflip": 0.0032996700329967,
+      "ci95": [
+        0.007435551032928957,
+        0.03766458870851153
+      ],
+      "ci90": [
+        0.009957467940497892,
+        0.0351426718009426
+      ],
+      "dz": 0.47091676419536616,
+      "p_t": 0.0044439835802128624,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "+",
+      "smaller_than_margin": true,
+      "set_level_p": 0.6626746506986028,
+      "random_set_sd_of_mean_contrast": 0.053175314386295504,
+      "predicted_sign": null
+    },
+    "short_pmi|Pu|PV_minus_CHOL|cilia_motile": {
+      "gene_set": "cilia_motile",
+      "role": "negative_control",
+      "n_set_genes_listed": 20,
+      "n_set_genes_used": 15,
+      "n_pairs": 42,
+      "n_donors": 41,
+      "estimate": -0.16599970768983624,
+      "sd_donor": 0.28249929597811874,
+      "boot_ci95": [
+        -0.24681233423592108,
+        -0.07684107566108667
+      ],
+      "p_signflip": 0.0010998900109989002,
+      "ci95": [
+        -0.2551674879341144,
+        -0.07683192744555804
+      ],
+      "ci90": [
+        -0.2402894931383967,
+        -0.09170992224127579
+      ],
+      "dz": -0.5876110491358318,
+      "p_t": 0.0005396514949335466,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.5489021956087824,
+      "random_set_sd_of_mean_contrast": 0.2851275001088693,
+      "predicted_sign": null
+    },
+    "short_pmi|Pu|PV_minus_CHOL|markers_chol": {
+      "gene_set": "markers_chol",
+      "role": "positive_control",
+      "n_set_genes_listed": 6,
+      "n_set_genes_used": 0,
+      "n_pairs": 42,
+      "n_donors": 41,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|Pu|PV_minus_CHOL|markers_pv": {
+      "gene_set": "markers_pv",
+      "role": "positive_control",
+      "n_set_genes_listed": 4,
+      "n_set_genes_used": 2,
+      "n_pairs": 42,
+      "n_donors": 41,
+      "status": "not evaluable (too few detected genes)"
+    },
+    "short_pmi|Pu|PV_minus_CHOL|markers_spn": {
+      "gene_set": "markers_spn",
+      "role": "positive_control",
+      "n_set_genes_listed": 9,
+      "n_set_genes_used": 8,
+      "n_pairs": 42,
+      "n_donors": 41,
+      "estimate": -0.5122017783522106,
+      "sd_donor": 0.36046419178461286,
+      "boot_ci95": [
+        -0.6241557812082082,
+        -0.4056367573045476
+      ],
+      "p_signflip": 9.999000099990002e-05,
+      "ci95": [
+        -0.6259783161934634,
+        -0.39842524051095773
+      ],
+      "ci90": [
+        -0.606994253416084,
+        -0.4174093032883371
+      ],
+      "dz": -1.4209505133266194,
+      "p_t": 2.737501339732262e-11,
+      "ci_basis": "t",
+      "outcome": "differs",
+      "direction": "-",
+      "smaller_than_margin": false,
+      "set_level_p": 0.17365269461077845,
+      "random_set_sd_of_mean_contrast": 0.39596799463611776,
+      "predicted_sign": null
+    },
+    "cross_region_agreement": {
+      "CHOL_minus_PROJ": {
+        "n_shared_donors": 32,
+        "spearman_r": 0.10300586510263929,
+        "p": 0.5747960821859175,
+        "means": {
+          "CaH": -0.28820163920256375,
+          "Pu": -0.27760766061395414
+        }
+      },
+      "PV_minus_PROJ": {
+        "n_shared_donors": 111,
+        "spearman_r": 0.29368199368199366,
+        "p": 0.001757643373645054,
+        "means": {
+          "CaH": -0.20853874043352522,
+          "Pu": -0.22651284792577955
+        }
+      },
+      "PV_minus_CHOL": {
+        "n_shared_donors": 29,
+        "spearman_r": 0.30935960591132994,
+        "p": 0.10246583497614896,
+        "means": {
+          "CaH": 0.05122781440947688,
+          "Pu": 0.02293049111037423
+        }
+      }
+    },
+    "validity": {
+      "CaH": {
+        "positive_controls_evaluated": 2,
+        "positive_controls_passed": 2,
+        "negative_controls_evaluated": 3,
+        "negative_controls_equivalent_or_null": 0,
+        "pipeline_validated": true
+      },
+      "Pu": {
+        "positive_controls_evaluated": 2,
+        "positive_controls_passed": 2,
+        "negative_controls_evaluated": 3,
+        "negative_controls_equivalent_or_null": 0,
+        "pipeline_validated": true
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+SPECIFICITY CHECK (post-freeze deviation) 2027-01-01; go-basic.obo sha d0ca0a8445c7b261; goa_human.gaf.gz sha db472faff1785878
+GO BP terms with >=1 mapped gene: 13004; annotated genes in GAF 31557, present in the data 14774 (47%)
+
+=== CaH CHOL_minus_PROJ: cilia set n=386 estimate -0.261; size window 193-772; 317 terms in window, 10 excluded (cilia-related or >25% overlap), 307 reference terms ===
+  cilia_primary: estimate -0.261; reference terms median +0.060, SD 0.141, 5th-95th pct -0.235..+0.243, min -0.513, max +0.328
+     share of reference terms at least as extreme: two-sided 0.075; same direction 0.036
+  primary minus motile-control genes: estimate -0.260; reference terms median +0.060, SD 0.141, 5th-95th pct -0.235..+0.243, min -0.513, max +0.328
+     share of reference terms at least as extreme: two-sided 0.075; same direction 0.036
+  most negative reference terms: synaptic signaling (-0.51); trans-synaptic signaling (-0.51); behavior (-0.44); cell-cell signaling (-0.40); cell communication (-0.37)
+  most positive reference terms: endosomal transport (+0.33); lipid transport (+0.33); protein transport (+0.33); cellular component disassembly (+0.29); Golgi vesicle transport (+0.29)
+
+=== CaH PV_minus_PROJ: cilia set n=388 estimate -0.226; size window 194-776; 309 terms in window, 10 excluded (cilia-related or >25% overlap), 299 reference terms ===
+  cilia_primary: estimate -0.226; reference terms median +0.069, SD 0.104, 5th-95th pct -0.130..+0.205, min -0.374, max +0.326
+     share of reference terms at least as extreme: two-sided 0.043; same direction 0.013
+  primary minus motile-control genes: estimate -0.195; reference terms median +0.069, SD 0.104, 5th-95th pct -0.130..+0.205, min -0.374, max +0.326
+     share of reference terms at least as extreme: two-sided 0.090; same direction 0.023
+  most negative reference terms: G protein-coupled receptor signaling pathway (-0.37); trans-synaptic signaling (-0.28); synaptic signaling (-0.26); regulation of trans-synaptic signaling (-0.21); regulation of monoatomic ion transport (-0.21)
+  most positive reference terms: generation of precursor metabolites and energy (+0.33); lipid transport (+0.28); small molecule catabolic process (+0.28); cellular response to endogenous stimulus (+0.28); carboxylic acid metabolic process (+0.27)
+
+=== CaH PV_minus_CHOL: cilia set n=401 estimate +0.058; size window 200-802; 317 terms in window, 10 excluded (cilia-related or >25% overlap), 307 reference terms ===
+  cilia_primary: estimate +0.058; reference terms median +0.014, SD 0.088, 5th-95th pct -0.112..+0.180, min -0.246, max +0.276
+     share of reference terms at least as extreme: two-sided 0.445; same direction 0.292
+  primary minus motile-control genes: estimate +0.042; reference terms median +0.014, SD 0.088, 5th-95th pct -0.112..+0.180, min -0.246, max +0.276
+     share of reference terms at least as extreme: two-sided 0.591; same direction 0.360
+  most negative reference terms: glycoprotein biosynthetic process (-0.25); glycoprotein metabolic process (-0.22); regulation of endocytosis (-0.19); regulation of vesicle-mediated transport (-0.19); phospholipid metabolic process (-0.18)
+  most positive reference terms: behavior (+0.28); nervous system development (+0.27); purine nucleotide metabolic process (+0.24); regulation of membrane potential (+0.24); system development (+0.23)
+
+=== Pu CHOL_minus_PROJ: cilia set n=386 estimate -0.264; size window 193-772; 317 terms in window, 10 excluded (cilia-related or >25% overlap), 307 reference terms ===
+  cilia_primary: estimate -0.264; reference terms median +0.079, SD 0.127, 5th-95th pct -0.133..+0.251, min -0.440, max +0.358
+     share of reference terms at least as extreme: two-sided 0.062; same direction 0.023
+  primary minus motile-control genes: estimate -0.246; reference terms median +0.079, SD 0.127, 5th-95th pct -0.133..+0.251, min -0.440, max +0.358
+     share of reference terms at least as extreme: two-sided 0.094; same direction 0.032
+  most negative reference terms: synaptic signaling (-0.44); trans-synaptic signaling (-0.40); cell-cell signaling (-0.34); cell communication (-0.31); behavior (-0.30)
+  most positive reference terms: endosomal transport (+0.36); lipid transport (+0.34); protein transport (+0.31); establishment of organelle localization (+0.30); vesicle organization (+0.29)
+
+=== Pu PV_minus_PROJ: cilia set n=388 estimate -0.221; size window 194-776; 309 terms in window, 10 excluded (cilia-related or >25% overlap), 299 reference terms ===
+  cilia_primary: estimate -0.221; reference terms median +0.065, SD 0.100, 5th-95th pct -0.109..+0.216, min -0.284, max +0.333
+     share of reference terms at least as extreme: two-sided 0.057; same direction 0.010
+  primary minus motile-control genes: estimate -0.211; reference terms median +0.065, SD 0.100, 5th-95th pct -0.109..+0.216, min -0.284, max +0.333
+     share of reference terms at least as extreme: two-sided 0.070; same direction 0.010
+  most negative reference terms: G protein-coupled receptor signaling pathway (-0.28); synaptic signaling (-0.22); gamete generation (-0.20); male gamete generation (-0.20); multicellular organismal reproductive process (-0.20)
+  most positive reference terms: lipid transport (+0.33); cellular response to endogenous stimulus (+0.33); cellular response to hormone stimulus (+0.30); monocarboxylic acid metabolic process (+0.28); generation of precursor metabolites and energy (+0.28)
+
+=== Pu PV_minus_CHOL: cilia set n=401 estimate +0.028; size window 200-802; 317 terms in window, 10 excluded (cilia-related or >25% overlap), 307 reference terms ===
+  cilia_primary: estimate +0.028; reference terms median +0.009, SD 0.090, 5th-95th pct -0.118..+0.182, min -0.216, max +0.262
+     share of reference terms at least as extreme: two-sided 0.695; same direction 0.373
+  primary minus motile-control genes: estimate +0.028; reference terms median +0.009, SD 0.090, 5th-95th pct -0.118..+0.182, min -0.216, max +0.262
+     share of reference terms at least as extreme: two-sided 0.701; same direction 0.380
+  most negative reference terms: regulation of endocytosis (-0.22); regulation of vesicle-mediated transport (-0.21); phospholipid metabolic process (-0.17); endocytosis (-0.16); cellular component disassembly (-0.15)
+  most positive reference terms: behavior (+0.26); regulation of membrane potential (+0.26); nervous system development (+0.24); negative regulation of cell differentiation (+0.24); cell-cell adhesion (+0.23)
+
